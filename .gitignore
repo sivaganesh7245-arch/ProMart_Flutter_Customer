@@ -1,0 +1,19 @@
+# Flutter/Dart
+**/build/**
+**/ios/Flutter/Flutter.framework**
+**/ios/Flutter/Flutter.podspec**
+**/ios/Pods/**
+**/ios/.symlinks/**
+**/ios/Flutter/App.framework**
+**/android/local.properties**
+**/android/app/debug/**
+**/android/app/profile/**
+**/android/app/release/**
+**/.flutter-plugins**
+**/.flutter-plugins-dependencies**
+**/.packages**
+**/pubspec.lock**
+**/web/index.html**
+**/.idea/**
+**/.vscode/**
+**/build/**
